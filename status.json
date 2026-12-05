@@ -1,0 +1,229 @@
+{
+  "generated_at": "2026-12-05T13:46:33+00:00",
+  "channels": 756,
+  "channels_main": 274,
+  "programmes": 61037,
+  "quality": {
+    "programmes": 61037,
+    "with_genre": 61037,
+    "with_rating": 32751,
+    "with_synopsis": 60233,
+    "placeholders": 21,
+    "estimated": 19501
+  },
+  "coverage_24h": {
+    "channels": 756,
+    "full_95": 584,
+    "half_50": 743
+  },
+  "coverage_72h": {
+    "channels": 756,
+    "full_95": 386,
+    "half_50": 703
+  },
+  "missing_logos": 14,
+  "sources_ok": 17,
+  "sources_total": 19,
+  "low_coverage_72h_sample": [
+    {
+      "id": "Inuyasha.br",
+      "hours": 2.7
+    },
+    {
+      "id": "OggyEAsBaratasTontas.br",
+      "hours": 2.8
+    },
+    {
+      "id": "OsPadrinhosMagicos.br",
+      "hours": 5.7
+    },
+    {
+      "id": "CrimeEInvestigacao.br",
+      "hours": 7.4
+    },
+    {
+      "id": "Beyblade.br",
+      "hours": 8.8
+    },
+    {
+      "id": "CultneTv.br",
+      "hours": 9.5
+    },
+    {
+      "id": "Premiere7.br",
+      "hours": 11.0
+    },
+    {
+      "id": "MyTimeMovieNetwork.br",
+      "hours": 11.3
+    },
+    {
+      "id": "Popeye.br",
+      "hours": 14.5
+    },
+    {
+      "id": "Ufc.br",
+      "hours": 14.5
+    },
+    {
+      "id": "AFeiticeira.br",
+      "hours": 14.8
+    },
+    {
+      "id": "CacadoresDeOvnis.br",
+      "hours": 15.7
+    },
+    {
+      "id": "DoraAAventureira.br",
+      "hours": 20.1
+    },
+    {
+      "id": "ClaroTvPlusMosaicoBrasileirao.br",
+      "hours": 23.5
+    },
+    {
+      "id": "Premiere3.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere4.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere5.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere8.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere9.br",
+      "hours": 24.0
+    },
+    {
+      "id": "BigBrother.br",
+      "hours": 24.0
+    },
+    {
+      "id": "TVComunitaria.br",
+      "hours": 24.0
+    },
+    {
+      "id": "ConmebolTv1.br",
+      "hours": 24.0
+    },
+    {
+      "id": "ConmebolTv2.br",
+      "hours": 24.0
+    },
+    {
+      "id": "ConmebolTv3.br",
+      "hours": 24.0
+    },
+    {
+      "id": "ConmebolTv4.br",
+      "hours": 24.0
+    },
+    {
+      "id": "SuperMix.br",
+      "hours": 24.0
+    },
+    {
+      "id": "MosaicoMultijogos.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Paramount.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Shoptime.br",
+      "hours": 24.0
+    },
+    {
+      "id": "TvConquista.br",
+      "hours": 24.0
+    },
+    {
+      "id": "TVTerceiroAnjo.br",
+      "hours": 24.0
+    },
+    {
+      "id": "WorldPokerTour.br",
+      "hours": 25.7
+    },
+    {
+      "id": "OHomemQueVeioDoCeu.br",
+      "hours": 27.0
+    },
+    {
+      "id": "Premiere2.br",
+      "hours": 27.5
+    },
+    {
+      "id": "BbcNews.br",
+      "hours": 29.0
+    },
+    {
+      "id": "FilmPlus.br",
+      "hours": 29.3
+    },
+    {
+      "id": "FilmPlusAction.br",
+      "hours": 29.3
+    },
+    {
+      "id": "FilmPlusEmotion.br",
+      "hours": 29.3
+    },
+    {
+      "id": "FilmPlusFamily.br",
+      "hours": 29.3
+    },
+    {
+      "id": "ToonGoggles.br",
+      "hours": 29.3
+    },
+    {
+      "id": "Netmovies.br",
+      "hours": 29.5
+    },
+    {
+      "id": "Premiere.br",
+      "hours": 33.5
+    },
+    {
+      "id": "Premiere6.br",
+      "hours": 33.5
+    },
+    {
+      "id": "RuntimeCinespanto.br",
+      "hours": 33.8
+    },
+    {
+      "id": "Desimpedidos.br",
+      "hours": 34.0
+    },
+    {
+      "id": "Gptv.br",
+      "hours": 34.0
+    },
+    {
+      "id": "AsTartarugasNinja.br",
+      "hours": 34.3
+    },
+    {
+      "id": "RuntimeAcao.br",
+      "hours": 35.3
+    },
+    {
+      "id": "MedoTv.br",
+      "hours": 35.5
+    },
+    {
+      "id": "UbisoftTv.br",
+      "hours": 35.5
+    }
+  ]
+}
