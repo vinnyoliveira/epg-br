@@ -1,0 +1,376 @@
+[
+  {
+    "generated_at": "2026-12-19T13:53:56+00:00",
+    "initial": false,
+    "channels": 766,
+    "programmes": 64580,
+    "programme_delta": 1733,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-18T20:21:51+00:00",
+    "initial": false,
+    "channels": 762,
+    "programmes": 62737,
+    "programme_delta": -682,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-18T02:01:53+00:00",
+    "initial": false,
+    "channels": 765,
+    "programmes": 63370,
+    "programme_delta": -197,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-16T22:55:35+00:00",
+    "initial": false,
+    "channels": 765,
+    "programmes": 64678,
+    "programme_delta": -1113,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-15T04:36:40+00:00",
+    "initial": false,
+    "channels": 756,
+    "programmes": 62938,
+    "programme_delta": 570,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-15T02:02:26+00:00",
+    "initial": false,
+    "channels": 756,
+    "programmes": 62368,
+    "programme_delta": -2301,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-14T02:01:57+00:00",
+    "initial": false,
+    "channels": 756,
+    "programmes": 63331,
+    "programme_delta": 2076,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-13T02:02:00+00:00",
+    "initial": false,
+    "channels": 756,
+    "programmes": 61624,
+    "programme_delta": 112,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-11T09:59:57+00:00",
+    "initial": false,
+    "channels": 756,
+    "programmes": 62808,
+    "programme_delta": -443,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-11T02:01:57+00:00",
+    "initial": false,
+    "channels": 756,
+    "programmes": 63251,
+    "programme_delta": -1081,
+    "added": [
+      {
+        "id": "TVSudoeste.br",
+        "name": "Globo TV Sudoeste"
+      }
+    ],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-10T02:33:28+00:00",
+    "initial": false,
+    "channels": 754,
+    "programmes": 62936,
+    "programme_delta": -2737,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-08T23:13:44+00:00",
+    "initial": false,
+    "channels": 754,
+    "programmes": 64107,
+    "programme_delta": -1368,
+    "added": [
+      {
+        "id": "TVVanguardaTaubate.br",
+        "name": "TV Vanguarda Taubaté"
+      }
+    ],
+    "removed": [
+      {
+        "id": "Canal2.br",
+        "name": "Canal 2"
+      },
+      {
+        "id": "CanalLegislativo.br",
+        "name": "Canal Legislativo"
+      }
+    ],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-07T21:29:09+00:00",
+    "initial": false,
+    "channels": 755,
+    "programmes": 63653,
+    "programme_delta": -1770,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-06T22:40:14+00:00",
+    "initial": false,
+    "channels": 755,
+    "programmes": 61457,
+    "programme_delta": 1172,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-05T14:28:18+00:00",
+    "initial": false,
+    "channels": 756,
+    "programmes": 60885,
+    "programme_delta": -152,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-05T00:24:07+00:00",
+    "initial": false,
+    "channels": 756,
+    "programmes": 59973,
+    "programme_delta": -5520,
+    "added": [
+      {
+        "id": "DPAFast.br",
+        "name": "Dpa Fast"
+      }
+    ],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-03T17:55:31+00:00",
+    "initial": false,
+    "channels": 755,
+    "programmes": 65908,
+    "programme_delta": -890,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-03T01:50:57+00:00",
+    "initial": false,
+    "channels": 754,
+    "programmes": 66748,
+    "programme_delta": -86,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-12-01T14:49:02+00:00",
+    "initial": false,
+    "channels": 754,
+    "programmes": 63585,
+    "programme_delta": 912,
+    "added": [
+      {
+        "id": "TodoMundoOdeiaOChris.br",
+        "name": "Todo Mundo Odeia o Chris"
+      }
+    ],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-30T20:54:45+00:00",
+    "initial": false,
+    "channels": 753,
+    "programmes": 62673,
+    "programme_delta": -1446,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-30T02:03:13+00:00",
+    "initial": false,
+    "channels": 753,
+    "programmes": 64119,
+    "programme_delta": 847,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-29T01:03:34+00:00",
+    "initial": false,
+    "channels": 753,
+    "programmes": 61956,
+    "programme_delta": -2101,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-27T23:55:46+00:00",
+    "initial": false,
+    "channels": 753,
+    "programmes": 63788,
+    "programme_delta": -984,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-27T02:04:51+00:00",
+    "initial": false,
+    "channels": 750,
+    "programmes": 64307,
+    "programme_delta": 244,
+    "added": [
+      {
+        "id": "TVSudoeste.br",
+        "name": "Globo TV Sudoeste"
+      }
+    ],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-26T00:01:40+00:00",
+    "initial": false,
+    "channels": 749,
+    "programmes": 62121,
+    "programme_delta": -343,
+    "added": [],
+    "removed": [
+      {
+        "id": "CanalLegislativo.br",
+        "name": "Canal Legislativo"
+      }
+    ],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-24T19:23:46+00:00",
+    "initial": false,
+    "channels": 752,
+    "programmes": 64269,
+    "programme_delta": 994,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-23T19:55:35+00:00",
+    "initial": false,
+    "channels": 752,
+    "programmes": 63761,
+    "programme_delta": 109,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-23T02:02:10+00:00",
+    "initial": false,
+    "channels": 752,
+    "programmes": 64231,
+    "programme_delta": 595,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-22T02:04:01+00:00",
+    "initial": false,
+    "channels": 752,
+    "programmes": 63810,
+    "programme_delta": 406,
+    "added": [
+      {
+        "id": "TVSudoeste.br",
+        "name": "Globo TV Sudoeste"
+      }
+    ],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  },
+  {
+    "generated_at": "2026-11-21T01:08:27+00:00",
+    "initial": false,
+    "channels": 750,
+    "programmes": 63620,
+    "programme_delta": -1284,
+    "added": [],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  }
+]
