@@ -1,0 +1,229 @@
+{
+  "generated_at": "2026-12-26T19:58:02+00:00",
+  "channels": 794,
+  "channels_main": 272,
+  "programmes": 58994,
+  "quality": {
+    "programmes": 58994,
+    "with_genre": 58994,
+    "with_rating": 35955,
+    "with_synopsis": 58584,
+    "placeholders": 34,
+    "estimated": 15602
+  },
+  "coverage_24h": {
+    "channels": 794,
+    "full_95": 558,
+    "half_50": 724
+  },
+  "coverage_72h": {
+    "channels": 794,
+    "full_95": 442,
+    "half_50": 692
+  },
+  "missing_logos": 52,
+  "sources_ok": 13,
+  "sources_total": 20,
+  "low_coverage_72h_sample": [
+    {
+      "id": "AvatarALendaDeAang.br",
+      "hours": 0.9
+    },
+    {
+      "id": "NarutoShippuden.br",
+      "hours": 0.9
+    },
+    {
+      "id": "CrimeEInvestigacao.br",
+      "hours": 1.6
+    },
+    {
+      "id": "SuperOnze.br",
+      "hours": 2.8
+    },
+    {
+      "id": "Inuyasha.br",
+      "hours": 4.5
+    },
+    {
+      "id": "OggyEAsBaratasTontas.br",
+      "hours": 4.9
+    },
+    {
+      "id": "Premiere6.br",
+      "hours": 6.0
+    },
+    {
+      "id": "OsPadrinhosMagicos.br",
+      "hours": 8.5
+    },
+    {
+      "id": "AFeiticeira.br",
+      "hours": 9.2
+    },
+    {
+      "id": "Popeye.br",
+      "hours": 11.6
+    },
+    {
+      "id": "DoraAAventureira.br",
+      "hours": 12.6
+    },
+    {
+      "id": "OEncantadorDeCaes.br",
+      "hours": 15.2
+    },
+    {
+      "id": "MyTimeMovieNetwork.br",
+      "hours": 18.1
+    },
+    {
+      "id": "OHomemQueVeioDoCeu.br",
+      "hours": 20.2
+    },
+    {
+      "id": "CacadoresDeOvnis.br",
+      "hours": 21.6
+    },
+    {
+      "id": "TVComunitaria.br",
+      "hours": 22.5
+    },
+    {
+      "id": "Premiere2.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere3.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere4.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere5.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere7.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere8.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Premiere9.br",
+      "hours": 24.0
+    },
+    {
+      "id": "BigBrother.br",
+      "hours": 24.0
+    },
+    {
+      "id": "BloombergTvBrazil.br",
+      "hours": 24.0
+    },
+    {
+      "id": "ConmebolTv1.br",
+      "hours": 24.0
+    },
+    {
+      "id": "ConmebolTv2.br",
+      "hours": 24.0
+    },
+    {
+      "id": "ConmebolTv3.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboPortugal.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboRedeAmazonasArquemes.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvClubeTeresina.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvMiranteSaoLuis.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvParaiba.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboRbsTvCruzAlta.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboRbsTvUruguaiana.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvAnhanguera.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvAnhangueraAnapolis.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvAnhangueraItumbiara.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvAnhangueraPalmas.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvFronteiraPresidentePrudente.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvGazetaSul.br",
+      "hours": 24.0
+    },
+    {
+      "id": "GloboTvLiberalCastanhal.br",
+      "hours": 24.0
+    },
+    {
+      "id": "MTV.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Novelissima.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Otaku.br",
+      "hours": 24.0
+    },
+    {
+      "id": "Paramount.br",
+      "hours": 24.0
+    },
+    {
+      "id": "PrimeVideoSport.br",
+      "hours": 24.0
+    },
+    {
+      "id": "SaborArte2.br",
+      "hours": 24.0
+    },
+    {
+      "id": "TVTerceiroAnjo.br",
+      "hours": 24.0
+    },
+    {
+      "id": "TvConquista.br",
+      "hours": 24.0
+    }
+  ]
+}

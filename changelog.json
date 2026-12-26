@@ -1,0 +1,3190 @@
+[
+  {
+    "generated_at": "2026-12-26T19:58:02+00:00",
+    "initial": false,
+    "channels": 794,
+    "programmes": 58994,
+    "programme_delta": 58994,
+    "added": [
+      {
+        "id": "ACacadoraDeReliquias.br",
+        "name": "A Caçadora de Relíquias"
+      },
+      {
+        "id": "AE.br",
+        "name": "A&E"
+      },
+      {
+        "id": "AFeiticeira.br",
+        "name": "A Feiticeira"
+      },
+      {
+        "id": "AXN.br",
+        "name": "AXN"
+      },
+      {
+        "id": "AcaoTotalTv.br",
+        "name": "Ação Total TV"
+      },
+      {
+        "id": "Acelerados.br",
+        "name": "Acelerados"
+      },
+      {
+        "id": "AcumuladoresCompulsivosPlus.br",
+        "name": "Acumuladores Compulsivos+"
+      },
+      {
+        "id": "AcumuladoresObsessivos.br",
+        "name": "Acumuladores Obsessivos"
+      },
+      {
+        "id": "Adorocinema.br",
+        "name": "AdoroCinema"
+      },
+      {
+        "id": "AdrenalinaPuraHalloween.br",
+        "name": "Adrenalina Pura Halloween"
+      },
+      {
+        "id": "AdrenalinaPuraTv.br",
+        "name": "Adrenalina Pura TV"
+      },
+      {
+        "id": "AdultSwim.br",
+        "name": "Adult Swim"
+      },
+      {
+        "id": "AgroMais.br",
+        "name": "Agromais"
+      },
+      {
+        "id": "AgroPlus.br",
+        "name": "Agro+"
+      },
+      {
+        "id": "AmazonSat.br",
+        "name": "Amazon Sat"
+      },
+      {
+        "id": "Amc.br",
+        "name": "AMC"
+      },
+      {
+        "id": "AmcSeries.br",
+        "name": "AMC Series"
+      },
+      {
+        "id": "AmorDeAluguelByNoveramaTv.br",
+        "name": "Amor de Aluguel by Noverama TV"
+      },
+      {
+        "id": "AnimalPlanet.br",
+        "name": "Animal Planet"
+      },
+      {
+        "id": "Arte1.br",
+        "name": "Arte 1"
+      },
+      {
+        "id": "AsTartarugasNinja.br",
+        "name": "As Tartarugas Ninja"
+      },
+      {
+        "id": "Assombracoes.br",
+        "name": "Assombrações"
+      },
+      {
+        "id": "AvatarALendaDeAang.br",
+        "name": "Avatar: A lenda de Aang"
+      },
+      {
+        "id": "BMCNews.br",
+        "name": "BM&C News"
+      },
+      {
+        "id": "BabySharkTv.br",
+        "name": "Baby Shark TV"
+      },
+      {
+        "id": "BabyTv.br",
+        "name": "Baby Tv"
+      },
+      {
+        "id": "Band.br",
+        "name": "Band"
+      },
+      {
+        "id": "BandAmazonas.br",
+        "name": "Band Amazonas"
+      },
+      {
+        "id": "BandBahia.br",
+        "name": "Band Bahia"
+      },
+      {
+        "id": "BandBrasilia.br",
+        "name": "Band Brasília"
+      },
+      {
+        "id": "BandCampinas.br",
+        "name": "Band Campinas"
+      },
+      {
+        "id": "BandCeara.br",
+        "name": "Band Ceará"
+      },
+      {
+        "id": "BandCuritiba.br",
+        "name": "Band Curitiba"
+      },
+      {
+        "id": "BandMinasBh.br",
+        "name": "Band Minas BH"
+      },
+      {
+        "id": "BandNews.br",
+        "name": "BandNews"
+      },
+      {
+        "id": "BandParana.br",
+        "name": "Band Paraná"
+      },
+      {
+        "id": "BandPaulista.br",
+        "name": "Band Paulista"
+      },
+      {
+        "id": "BandRS.br",
+        "name": "Band RS"
+      },
+      {
+        "id": "BandRio.br",
+        "name": "Band Rio"
+      },
+      {
+        "id": "BandRioInterior.br",
+        "name": "Band Rio Interior"
+      },
+      {
+        "id": "BandRn.br",
+        "name": "Band RN"
+      },
+      {
+        "id": "BandSports.br",
+        "name": "Bandsports"
+      },
+      {
+        "id": "BandTriangulo.br",
+        "name": "Band Triângulo"
+      },
+      {
+        "id": "BandVale.br",
+        "name": "Band Vale"
+      },
+      {
+        "id": "BandnewsFm.br",
+        "name": "Bandnews FM"
+      },
+      {
+        "id": "BbcNews.br",
+        "name": "BBC News"
+      },
+      {
+        "id": "BbcWorldNews.br",
+        "name": "BBC World News"
+      },
+      {
+        "id": "BetPluto.br",
+        "name": "Bet Pluto"
+      },
+      {
+        "id": "BetPlutoTv.br",
+        "name": "BET Pluto TV"
+      },
+      {
+        "id": "Beyblade.br",
+        "name": "Beyblade"
+      },
+      {
+        "id": "BigBrother.br",
+        "name": "Big Brother"
+      },
+      {
+        "id": "Bis.br",
+        "name": "BIS"
+      },
+      {
+        "id": "Bloomberg.br",
+        "name": "Bloomberg"
+      },
+      {
+        "id": "BloombergTvBrazil.br",
+        "name": "BloombergTvBrazil.br"
+      },
+      {
+        "id": "BloombergTvPlus.br",
+        "name": "Bloomberg TV+"
+      },
+      {
+        "id": "BlueBloods.br",
+        "name": "Blue Bloods"
+      },
+      {
+        "id": "BmC.br",
+        "name": "BM&C"
+      },
+      {
+        "id": "BoaVontadeTV.br",
+        "name": "Boa Vontade TV"
+      },
+      {
+        "id": "BobEsponjaCalcaQuadrada.br",
+        "name": "Bob Esponja Calça Quadrada"
+      },
+      {
+        "id": "BorutoNarutoNextGenerations.br",
+        "name": "Boruto: Naruto Next Generations"
+      },
+      {
+        "id": "BoxKidsTV.br",
+        "name": "Box Kids"
+      },
+      {
+        "id": "BrInTv.br",
+        "name": "BR IN TV"
+      },
+      {
+        "id": "C3Tv.br",
+        "name": "C3 TV"
+      },
+      {
+        "id": "CNNBrasil.br",
+        "name": "CNN Brasil"
+      },
+      {
+        "id": "CNNBrasilMoney.br",
+        "name": "CNN Brasil Money"
+      },
+      {
+        "id": "CacadoresDeOvnis.br",
+        "name": "Caçadores de Óvnis"
+      },
+      {
+        "id": "Canal2.br",
+        "name": "Canal 2"
+      },
+      {
+        "id": "CanalBrasil.br",
+        "name": "Canal Brasil"
+      },
+      {
+        "id": "CanalDeVendasNet.br",
+        "name": "Canal de Vendas NET"
+      },
+      {
+        "id": "CanalDoArtesanato.br",
+        "name": "Canal do Artesanato"
+      },
+      {
+        "id": "CanalEducacao.br",
+        "name": "Canal Educação"
+      },
+      {
+        "id": "CanalGoatFast.br",
+        "name": "Canal Goat Fast"
+      },
+      {
+        "id": "CanalGov.br",
+        "name": "Canal GOV"
+      },
+      {
+        "id": "CanalLegislativo.br",
+        "name": "Canal Legislativo"
+      },
+      {
+        "id": "CanalOff.br",
+        "name": "Off"
+      },
+      {
+        "id": "CanalRural.br",
+        "name": "Canal Rural"
+      },
+      {
+        "id": "CanalUOL.br",
+        "name": "UOL"
+      },
+      {
+        "id": "CanalViva.br",
+        "name": "Viva"
+      },
+      {
+        "id": "CanaldoBoi.br",
+        "name": "Canal do Boi"
+      },
+      {
+        "id": "CanaldoCriador.br",
+        "name": "Canal do Criador"
+      },
+      {
+        "id": "CarasPlus.br",
+        "name": "Caras+"
+      },
+      {
+        "id": "CarasTv.br",
+        "name": "Caras TV"
+      },
+      {
+        "id": "CaravanaPlayPlus.br",
+        "name": "Caravana Play +"
+      },
+      {
+        "id": "Cartoon.br",
+        "name": "Cartoon"
+      },
+      {
+        "id": "CartoonNetwork.br",
+        "name": "Cartoon Network"
+      },
+      {
+        "id": "Cartoonito.br",
+        "name": "Cartoonito"
+      },
+      {
+        "id": "CazeTV.br",
+        "name": "Cazé TV"
+      },
+      {
+        "id": "CazetvFast.br",
+        "name": "CazeTV Fast"
+      },
+      {
+        "id": "Cbi.br",
+        "name": "CBI"
+      },
+      {
+        "id": "CbsNews247.br",
+        "name": "CBS News 24/7"
+      },
+      {
+        "id": "Cgtn.br",
+        "name": "CGTN"
+      },
+      {
+        "id": "CharmedJovensBruxas.br",
+        "name": "Charmed: Jovens Bruxas"
+      },
+      {
+        "id": "ChefTV.br",
+        "name": "Chef TV"
+      },
+      {
+        "id": "CindieLite.br",
+        "name": "Cindie Lite"
+      },
+      {
+        "id": "CinePipoca.br",
+        "name": "Cine Pipoca"
+      },
+      {
+        "id": "CinebrasiltvPlus.br",
+        "name": "CinebrasilTV +"
+      },
+      {
+        "id": "Cinecanal.br",
+        "name": "Cinecanal"
+      },
+      {
+        "id": "Cinemax.br",
+        "name": "Cinemax"
+      },
+      {
+        "id": "ClaroTvPlus.br",
+        "name": "Claro TV+"
+      },
+      {
+        "id": "ClaroTvPlusTransmissaoAcessivel.br",
+        "name": "Claro TV+ Transmissão Acessível"
+      },
+      {
+        "id": "Climatempo.br",
+        "name": "TV Climatempo"
+      },
+      {
+        "id": "ClubeDoTerror.br",
+        "name": "Clube do Terror"
+      },
+      {
+        "id": "CnnEnEspanol.br",
+        "name": "CNN EN Español"
+      },
+      {
+        "id": "CnnInternational.br",
+        "name": "CNN International"
+      },
+      {
+        "id": "Cnni.br",
+        "name": "CNNi"
+      },
+      {
+        "id": "Cnt.br",
+        "name": "CNT"
+      },
+      {
+        "id": "Cocorico.br",
+        "name": "Cocoricó"
+      },
+      {
+        "id": "Combate.br",
+        "name": "Combate"
+      },
+      {
+        "id": "ComedyCentral.br",
+        "name": "Comedy Central"
+      },
+      {
+        "id": "ComedyCentralPlutoTv.br",
+        "name": "Comedy Central Pluto TV"
+      },
+      {
+        "id": "ComedyCentralSouthPark.br",
+        "name": "Comedy Central South Park"
+      },
+      {
+        "id": "ConmebolTv1.br",
+        "name": "Conmebol TV 1"
+      },
+      {
+        "id": "ConmebolTv2.br",
+        "name": "Conmebol TV 2"
+      },
+      {
+        "id": "ConmebolTv3.br",
+        "name": "Conmebol TV 3"
+      },
+      {
+        "id": "ConmebolTv4.br",
+        "name": "Conmebol TV 4"
+      },
+      {
+        "id": "CopaDoBrasil01.br",
+        "name": "Copa do Brasil 01"
+      },
+      {
+        "id": "CrimeEInvestigacao.br",
+        "name": "Crime e Investigação"
+      },
+      {
+        "id": "CsiMiami.br",
+        "name": "CSI: Miami"
+      },
+      {
+        "id": "CultneTv.br",
+        "name": "CULTNE.TV"
+      },
+      {
+        "id": "CulturaFast.br",
+        "name": "Cultura Fast"
+      },
+      {
+        "id": "Curta.br",
+        "name": "Curta!"
+      },
+      {
+        "id": "DPAFast.br",
+        "name": "Dpa Fast"
+      },
+      {
+        "id": "DeathNote.br",
+        "name": "Death Note"
+      },
+      {
+        "id": "Desimpedidos.br",
+        "name": "Desimpedidos"
+      },
+      {
+        "id": "DetetivesMedicos.br",
+        "name": "Detetives Médicos"
+      },
+      {
+        "id": "DeutscheWelle.br",
+        "name": "Deutsche Welle"
+      },
+      {
+        "id": "DiaTV.br",
+        "name": "DiaTV"
+      },
+      {
+        "id": "DiffRentStrokesArnold.br",
+        "name": "Diff’rent Strokes Arnold"
+      },
+      {
+        "id": "DiscoveryChannel.br",
+        "name": "Discovery Channel"
+      },
+      {
+        "id": "DiscoveryHomeHealth.br",
+        "name": "Discovery Home & Health"
+      },
+      {
+        "id": "DiscoveryId.br",
+        "name": "ID"
+      },
+      {
+        "id": "DiscoveryKids.br",
+        "name": "Discovery Kids"
+      },
+      {
+        "id": "DiscoveryScience.br",
+        "name": "Discovery Science"
+      },
+      {
+        "id": "DiscoveryTheater.br",
+        "name": "Discovery Theater"
+      },
+      {
+        "id": "DiscoveryTurbo.br",
+        "name": "Discovery Turbo"
+      },
+      {
+        "id": "DiscoveryWorld.br",
+        "name": "Discovery World"
+      },
+      {
+        "id": "DisneyChannel.br",
+        "name": "Disney Channel"
+      },
+      {
+        "id": "DisneyPlusEspn.br",
+        "name": "Disney+ ESPN"
+      },
+      {
+        "id": "DisneyPlusEspn2.br",
+        "name": "Disney+ ESPN 2"
+      },
+      {
+        "id": "DisneyPlusEspn3.br",
+        "name": "Disney+ ESPN 3"
+      },
+      {
+        "id": "DisneyPlusEspn4.br",
+        "name": "Disney+ ESPN 4"
+      },
+      {
+        "id": "DisneyPlusEspn5.br",
+        "name": "Disney+ ESPN 5"
+      },
+      {
+        "id": "DisneyPlusEspn6.br",
+        "name": "Disney+ ESPN 6"
+      },
+      {
+        "id": "DisneyPlusXsportsBrasil.br",
+        "name": "Disney+ Xsports Brasil"
+      },
+      {
+        "id": "DogTv.br",
+        "name": "Dog TV"
+      },
+      {
+        "id": "Domingao.br",
+        "name": "Domingao"
+      },
+      {
+        "id": "DoraAAventureira.br",
+        "name": "Dora, A Aventureira"
+      },
+      {
+        "id": "Dreamworks.br",
+        "name": "DreamWorks"
+      },
+      {
+        "id": "Ducktv.br",
+        "name": "DuckTV"
+      },
+      {
+        "id": "DumDum.br",
+        "name": "dumdum"
+      },
+      {
+        "id": "DwTv.br",
+        "name": "Dw-Tv"
+      },
+      {
+        "id": "EEntertainmentTelevision.br",
+        "name": "E!"
+      },
+      {
+        "id": "EPTVCampinaseregiao.br",
+        "name": "EPTV Campinas"
+      },
+      {
+        "id": "EPTVCentral.br",
+        "name": "EPTV Central"
+      },
+      {
+        "id": "EPTVRibeiraoPretoeregiao.br",
+        "name": "EPTV Ribeirão Preto"
+      },
+      {
+        "id": "EPTVSaoCarloseararaquara.br",
+        "name": "EPTV São Carlos"
+      },
+      {
+        "id": "EPTVSuldeMinas.br",
+        "name": "EPTV Sul de Minas"
+      },
+      {
+        "id": "ESPN.br",
+        "name": "ESPN"
+      },
+      {
+        "id": "ESPN3.br",
+        "name": "ESPN 3"
+      },
+      {
+        "id": "ESPN4.br",
+        "name": "ESPN 4"
+      },
+      {
+        "id": "Espn2.br",
+        "name": "ESPN 2"
+      },
+      {
+        "id": "Espn5.br",
+        "name": "ESPN 5"
+      },
+      {
+        "id": "Espn6.br",
+        "name": "ESPN 6"
+      },
+      {
+        "id": "EstadoParanormal.br",
+        "name": "Estado Paranormal"
+      },
+      {
+        "id": "Eurochannel.br",
+        "name": "Eurochannel"
+      },
+      {
+        "id": "Euronews.br",
+        "name": "Euronews"
+      },
+      {
+        "id": "EuronewsPortugues.br",
+        "name": "Euronews Português"
+      },
+      {
+        "id": "Failarmy.br",
+        "name": "FailArmy"
+      },
+      {
+        "id": "FashionTV.br",
+        "name": "FashionTV"
+      },
+      {
+        "id": "FatosDesconhecidos.br",
+        "name": "Fatos Desconhecidos"
+      },
+      {
+        "id": "FifaPlus.br",
+        "name": "Fifa+"
+      },
+      {
+        "id": "FightNetwork.br",
+        "name": "[CA] Fight Network"
+      },
+      {
+        "id": "FilmArts.br",
+        "name": "Film & Arts"
+      },
+      {
+        "id": "FilmPlus.br",
+        "name": "Film+"
+      },
+      {
+        "id": "FilmPlusAction.br",
+        "name": "Film+ Action"
+      },
+      {
+        "id": "FilmPlusEmotion.br",
+        "name": "Film+ Emotion"
+      },
+      {
+        "id": "FilmPlusFamily.br",
+        "name": "Film+ Family"
+      },
+      {
+        "id": "FilmPlusShorts.br",
+        "name": "Film+ Shorts"
+      },
+      {
+        "id": "FilmelierEsperanca.br",
+        "name": "Filmelier Esperança"
+      },
+      {
+        "id": "FilmelierPaixao.br",
+        "name": "Filmelier Paixão"
+      },
+      {
+        "id": "FilmelierTv.br",
+        "name": "Filmelier TV"
+      },
+      {
+        "id": "FilmelierVidaReal.br",
+        "name": "Filmelier Vida Real"
+      },
+      {
+        "id": "FilmesSuspense.br",
+        "name": "Filmes Suspense"
+      },
+      {
+        "id": "FilmriseSeries.br",
+        "name": "Filmrise Series"
+      },
+      {
+        "id": "FishTV.br",
+        "name": "Fish TV"
+      },
+      {
+        "id": "Fitdance.br",
+        "name": "Fitdance"
+      },
+      {
+        "id": "FonteTV.br",
+        "name": "Fonte TV"
+      },
+      {
+        "id": "FoodNetwork.br",
+        "name": "Food Network"
+      },
+      {
+        "id": "FoxNews.br",
+        "name": "Fox News"
+      },
+      {
+        "id": "France24.br",
+        "name": "France 24"
+      },
+      {
+        "id": "FuelTv.br",
+        "name": "Fuel TV"
+      },
+      {
+        "id": "Futura.br",
+        "name": "Futura"
+      },
+      {
+        "id": "GNT.br",
+        "name": "GNT"
+      },
+      {
+        "id": "GloboAmazonas.br",
+        "name": "Globo Amazonas"
+      },
+      {
+        "id": "GloboCuiaba.br",
+        "name": "Globo Cuiabá"
+      },
+      {
+        "id": "GloboFortaleza.br",
+        "name": "Globo Fortaleza"
+      },
+      {
+        "id": "GloboInternacional.br",
+        "name": "Globo Internacional"
+      },
+      {
+        "id": "GloboNews.br",
+        "name": "GloboNews"
+      },
+      {
+        "id": "GloboPortugal.br",
+        "name": "Globo Portugal"
+      },
+      {
+        "id": "GloboRbsTvCruzAlta.br",
+        "name": "GloboRbsTvCruzAlta.br"
+      },
+      {
+        "id": "GloboRbsTvUruguaiana.br",
+        "name": "GloboRbsTvUruguaiana.br"
+      },
+      {
+        "id": "GloboRedeAmazonasArquemes.br",
+        "name": "Globo Rede Amazonas Arquemes"
+      },
+      {
+        "id": "GloboRpcTvGuarapuava.br",
+        "name": "Globo RPC TV Guarapuava"
+      },
+      {
+        "id": "GloboSat.br",
+        "name": "Globo Sat"
+      },
+      {
+        "id": "GloboTvAlvoradaDoSul.br",
+        "name": "Globo TV Alvorada do Sul"
+      },
+      {
+        "id": "GloboTvAnhanguera.br",
+        "name": "GloboTvAnhanguera.br"
+      },
+      {
+        "id": "GloboTvAnhangueraAnapolis.br",
+        "name": "GloboTvAnhangueraAnapolis.br"
+      },
+      {
+        "id": "GloboTvAnhangueraItumbiara.br",
+        "name": "GloboTvAnhangueraItumbiara.br"
+      },
+      {
+        "id": "GloboTvAnhangueraPalmas.br",
+        "name": "GloboTvAnhangueraPalmas.br"
+      },
+      {
+        "id": "GloboTvBelem.br",
+        "name": "Globo TV Belém"
+      },
+      {
+        "id": "GloboTvClubeTeresina.br",
+        "name": "Globo TV Clube Teresina"
+      },
+      {
+        "id": "GloboTvFronteiraPresidentePrudente.br",
+        "name": "GloboTvFronteiraPresidentePrudente.br"
+      },
+      {
+        "id": "GloboTvGazetaSul.br",
+        "name": "GloboTvGazetaSul.br"
+      },
+      {
+        "id": "GloboTvGazeteVitoria.br",
+        "name": "Globo TV Gazete Vitória"
+      },
+      {
+        "id": "GloboTvLiberalBelem.br",
+        "name": "Globo TV Liberal Belém"
+      },
+      {
+        "id": "GloboTvLiberalCastanhal.br",
+        "name": "GloboTvLiberalCastanhal.br"
+      },
+      {
+        "id": "GloboTvMiranteSaoLuis.br",
+        "name": "Globo TV Mirante São Luís"
+      },
+      {
+        "id": "GloboTvParaiba.br",
+        "name": "Globo TV Paraíba"
+      },
+      {
+        "id": "GloboTvVerdesMaresFortaleza.br",
+        "name": "Globo TV Verdes Mares Fortaleza"
+      },
+      {
+        "id": "GloboplayNovelas.br",
+        "name": "Globoplay Novelas"
+      },
+      {
+        "id": "Gloob.br",
+        "name": "Gloob"
+      },
+      {
+        "id": "Gloobinho.br",
+        "name": "Gloobinho"
+      },
+      {
+        "id": "Gptv.br",
+        "name": "Gptv"
+      },
+      {
+        "id": "Grachi.br",
+        "name": "Grachi"
+      },
+      {
+        "id": "HBO.br",
+        "name": "HBO"
+      },
+      {
+        "id": "HBO2.br",
+        "name": "HBO2"
+      },
+      {
+        "id": "HBOFamily.br",
+        "name": "HBO Family"
+      },
+      {
+        "id": "HBOMundi.br",
+        "name": "HBO Mundi"
+      },
+      {
+        "id": "HBOPlus.br",
+        "name": "HBO Plus"
+      },
+      {
+        "id": "HBOPop.br",
+        "name": "HBO Pop"
+      },
+      {
+        "id": "HBOSignature.br",
+        "name": "HBO Signature"
+      },
+      {
+        "id": "HBOXtreme.br",
+        "name": "HBO Xtreme"
+      },
+      {
+        "id": "HalloAnimePlus.br",
+        "name": "Hallo Anime +"
+      },
+      {
+        "id": "HalloBrasil.br",
+        "name": "Hallo Brasil"
+      },
+      {
+        "id": "HalloClassicPlus.br",
+        "name": "Hallo Classic +"
+      },
+      {
+        "id": "HalloDoc.br",
+        "name": "Hallo Doc"
+      },
+      {
+        "id": "HalloDoramaPlus.br",
+        "name": "Hallo Dorama +"
+      },
+      {
+        "id": "HalloMovies2Plus.br",
+        "name": "Hallo Movies 2 +"
+      },
+      {
+        "id": "HalloMoviesPlus.br",
+        "name": "Hallo Movies +"
+      },
+      {
+        "id": "HalloMusicPlus.br",
+        "name": "Hallo Music +"
+      },
+      {
+        "id": "HalloSeriesPlus.br",
+        "name": "Hallo Series +"
+      },
+      {
+        "id": "HeyArnold.br",
+        "name": "Hey Arnold!"
+      },
+      {
+        "id": "Hgtv.br",
+        "name": "HGTV"
+      },
+      {
+        "id": "History.br",
+        "name": "History"
+      },
+      {
+        "id": "History2.br",
+        "name": "History 2"
+      },
+      {
+        "id": "Homeful.br",
+        "name": "Homeful"
+      },
+      {
+        "id": "HunterXHunter.br",
+        "name": "Hunter x Hunter"
+      },
+      {
+        "id": "ISTV.br",
+        "name": "Istv"
+      },
+      {
+        "id": "InChannelAppDisneyPlus.br",
+        "name": "In Channel App Disney+"
+      },
+      {
+        "id": "InspetorBugiganga.br",
+        "name": "Inspetor Bugiganga"
+      },
+      {
+        "id": "InterTVAltoLitoral.br",
+        "name": "Inter TV Alto Litoral - Globo"
+      },
+      {
+        "id": "InterTVCabugi.br",
+        "name": "Inter TV Cabugi"
+      },
+      {
+        "id": "InterTVCostaBranca.br",
+        "name": "Globo Inter TV Costa Branca"
+      },
+      {
+        "id": "InterTVGrandeMinas.br",
+        "name": "Inter TV Grande Minas"
+      },
+      {
+        "id": "InterTVSerraPlusMar.br",
+        "name": "InterTV Serra+Mar"
+      },
+      {
+        "id": "InterTvDosVales.br",
+        "name": "Inter TV dos Vales"
+      },
+      {
+        "id": "InterTvPlanicieTvGlobo.br",
+        "name": "Inter TV Planicíe - TV Globo"
+      },
+      {
+        "id": "Inuyasha.br",
+        "name": "Inuyasha"
+      },
+      {
+        "id": "InvestigationDiscovery.br",
+        "name": "Investigação Discovery"
+      },
+      {
+        "id": "JPNews.br",
+        "name": "JP News"
+      },
+      {
+        "id": "JojoSBizarreAdventure.br",
+        "name": "JoJo’s Bizarre Adventure"
+      },
+      {
+        "id": "JornadaNasEstrelasANovaGeracao.br",
+        "name": "Jornada nas Estrelas - A Nova Geração"
+      },
+      {
+        "id": "JornadaNasEstrelasDeepSpaceNine.br",
+        "name": "Jornada nas Estrelas - Deep Space Nine"
+      },
+      {
+        "id": "JornadaNasEstrelasVoyager.br",
+        "name": "Jornada nas Estrelas - Voyager"
+      },
+      {
+        "id": "JovemPanNews.br",
+        "name": "Jovem Pan News"
+      },
+      {
+        "id": "KenanKel.br",
+        "name": "Kenan & Kel"
+      },
+      {
+        "id": "Lbv.br",
+        "name": "LBV"
+      },
+      {
+        "id": "Lifetime.br",
+        "name": "Lifetime"
+      },
+      {
+        "id": "Like.br",
+        "name": "Like"
+      },
+      {
+        "id": "LmcPlus.br",
+        "name": "LMC+"
+      },
+      {
+        "id": "MBCBrasilTV.br",
+        "name": "Mbc Brasil"
+      },
+      {
+        "id": "MTV.br",
+        "name": "MTV"
+      },
+      {
+        "id": "Macgyver.br",
+        "name": "MacGyver"
+      },
+      {
+        "id": "MaisMasterchefBrasil.br",
+        "name": "Mais MasterChef Brasil"
+      },
+      {
+        "id": "MalhacaoFast.br",
+        "name": "Malhação Fast"
+      },
+      {
+        "id": "Markket.br",
+        "name": "Markket"
+      },
+      {
+        "id": "Masterchef.br",
+        "name": "MasterChef Brasil"
+      },
+      {
+        "id": "MasterchefBrasilProfissionais.br",
+        "name": "MasterChef Brasil Profissionais"
+      },
+      {
+        "id": "MedoTv.br",
+        "name": "Medo TV"
+      },
+      {
+        "id": "Megapix.br",
+        "name": "Megapix"
+      },
+      {
+        "id": "Mezzo.br",
+        "name": "Mezzo"
+      },
+      {
+        "id": "MisteriosSemSolucao.br",
+        "name": "Mistérios sem Solução"
+      },
+      {
+        "id": "ModoViagem.br",
+        "name": "Modo Viagem"
+      },
+      {
+        "id": "Moranguinho.br",
+        "name": "Moranguinho"
+      },
+      {
+        "id": "MosaicoMultijogos.br",
+        "name": "Mosaico Multijogos"
+      },
+      {
+        "id": "Moviesphere.br",
+        "name": "MovieSphere by Lionsgate"
+      },
+      {
+        "id": "MrBean.br",
+        "name": "Mr. Bean"
+      },
+      {
+        "id": "MtvAreYouTheOne.br",
+        "name": "MTV Are you the One?"
+      },
+      {
+        "id": "MtvBiggestPop.br",
+        "name": "MTV Biggest Pop"
+      },
+      {
+        "id": "MtvCatfish.br",
+        "name": "MTV Catfish"
+      },
+      {
+        "id": "MtvClassic.br",
+        "name": "MTV Classic"
+      },
+      {
+        "id": "MtvComOEx.br",
+        "name": "MTV Com o Ex"
+      },
+      {
+        "id": "MtvDrag.br",
+        "name": "MTV Drag"
+      },
+      {
+        "id": "MtvInkMaster.br",
+        "name": "MTV Ink Master"
+      },
+      {
+        "id": "MtvJovensEMaes.br",
+        "name": "MTV Jovens e Mães"
+      },
+      {
+        "id": "MtvPlutoTv.br",
+        "name": "MTV Pluto TV"
+      },
+      {
+        "id": "MtvReality.br",
+        "name": "MTV Reality"
+      },
+      {
+        "id": "MtvRocks.br",
+        "name": "MTV Rocks"
+      },
+      {
+        "id": "MtvShore.br",
+        "name": "MTV Shore"
+      },
+      {
+        "id": "Multishow.br",
+        "name": "Multishow"
+      },
+      {
+        "id": "MusicBoxBrazil.br",
+        "name": "Music Box Brazil"
+      },
+      {
+        "id": "MyTimeMovieNetwork.br",
+        "name": "Mytime Movie Network"
+      },
+      {
+        "id": "NSCTVBlumenau.br",
+        "name": "NSC TV Blumenau - TV Globo"
+      },
+      {
+        "id": "NSCTVCentroOeste.br",
+        "name": "NSC TV Centro Oeste - TV Globo"
+      },
+      {
+        "id": "NSCTVChapeco.br",
+        "name": "NSC TV Chapecó - TV Globo"
+      },
+      {
+        "id": "NSCTVCriciuma.br",
+        "name": "NSC TV Criciúma - TV Globo"
+      },
+      {
+        "id": "NSCTVFlorianopolis.br",
+        "name": "NSC TV Florianópolis TV Globo"
+      },
+      {
+        "id": "NSCTVJoinville.br",
+        "name": "NSC TV Joinville - TV Globo"
+      },
+      {
+        "id": "NSports.br",
+        "name": "NSports"
+      },
+      {
+        "id": "Naruto.br",
+        "name": "Naruto"
+      },
+      {
+        "id": "NarutoShippuden.br",
+        "name": "Naruto Shippuden"
+      },
+      {
+        "id": "NationalGeographic.br",
+        "name": "National Geographic"
+      },
+      {
+        "id": "Naturetime.br",
+        "name": "NatureTime"
+      },
+      {
+        "id": "NbaLeaguePass1.br",
+        "name": "NBA League Pass 1"
+      },
+      {
+        "id": "NbaTvInternational.br",
+        "name": "NBA TV International"
+      },
+      {
+        "id": "Ncis.br",
+        "name": "NCIS"
+      },
+      {
+        "id": "Ndtv.br",
+        "name": "NDTV"
+      },
+      {
+        "id": "NdtvFlorianopolis.br",
+        "name": "NDTV Florianópolis"
+      },
+      {
+        "id": "Netmovies.br",
+        "name": "Netmovies"
+      },
+      {
+        "id": "NflChannel.br",
+        "name": "NFL Channel"
+      },
+      {
+        "id": "NflGamePass1.br",
+        "name": "NFL Game Pass 1"
+      },
+      {
+        "id": "NflNetwork.br",
+        "name": "NFL Network"
+      },
+      {
+        "id": "Nhk.br",
+        "name": "NHK"
+      },
+      {
+        "id": "NhkWorldJapan.br",
+        "name": "NHK World Japan"
+      },
+      {
+        "id": "NhkWorldPremium.br",
+        "name": "NHK World Premium"
+      },
+      {
+        "id": "NickJrClub.br",
+        "name": "Nick Jr. Club"
+      },
+      {
+        "id": "NickelodeonClassico.br",
+        "name": "Nickelodeon Clássico"
+      },
+      {
+        "id": "NickelodeonIcarly.br",
+        "name": "Nickelodeon iCarly"
+      },
+      {
+        "id": "NickelodeonTeen.br",
+        "name": "Nickelodeon Teen"
+      },
+      {
+        "id": "NickelodeonToons.br",
+        "name": "Nickelodeon Toons"
+      },
+      {
+        "id": "Novelissima.br",
+        "name": "Novelíssima"
+      },
+      {
+        "id": "NovoTempo.br",
+        "name": "Novo Tempo"
+      },
+      {
+        "id": "NsportsFast.br",
+        "name": "Nsports Fast"
+      },
+      {
+        "id": "Numbers.br",
+        "name": "Numbers"
+      },
+      {
+        "id": "OEncantadorDeCaes.br",
+        "name": "O Encantador de Cães"
+      },
+      {
+        "id": "OHomemQueVeioDoCeu.br",
+        "name": "O Homem que veio do Céu"
+      },
+      {
+        "id": "OReiDoBairro.br",
+        "name": "O Rei do Bairro"
+      },
+      {
+        "id": "OReinoInfantil.br",
+        "name": "O Reino Infantil"
+      },
+      {
+        "id": "OggyEAsBaratasTontas.br",
+        "name": "Oggy e as Baratas Tontas"
+      },
+      {
+        "id": "OnePiece.br",
+        "name": "One Piece"
+      },
+      {
+        "id": "OsArquivosDoFbi.br",
+        "name": "Os Arquivos do FBI"
+      },
+      {
+        "id": "OsPadrinhosMagicos.br",
+        "name": "Os Padrinhos Mágicos"
+      },
+      {
+        "id": "OsSmurfs.br",
+        "name": "Os Smurfs"
+      },
+      {
+        "id": "Otaku.br",
+        "name": "Otaku.br"
+      },
+      {
+        "id": "Paramount.br",
+        "name": "Paramount"
+      },
+      {
+        "id": "ParamountPlus1.br",
+        "name": "Paramount+ 1"
+      },
+      {
+        "id": "ParamountPlus2.br",
+        "name": "Paramount+ 2"
+      },
+      {
+        "id": "ParamountPlus3.br",
+        "name": "Paramount+ 3"
+      },
+      {
+        "id": "ParamountPlus4.br",
+        "name": "Paramount+ 4"
+      },
+      {
+        "id": "PawPatrolPatrulhaCanina.br",
+        "name": "PAW Patrol Patrulha Canina"
+      },
+      {
+        "id": "PegadinhasJustForLaughs.br",
+        "name": "Pegadinhas - Just for Laughs"
+      },
+      {
+        "id": "PflMma.br",
+        "name": "PFL MMA"
+      },
+      {
+        "id": "PlayTV.br",
+        "name": "Play TV"
+      },
+      {
+        "id": "PlayboyTV.br",
+        "name": "Playboy TV"
+      },
+      {
+        "id": "PlaytvFast.br",
+        "name": "PlayTV Fast"
+      },
+      {
+        "id": "PlusSBTNovelas.br",
+        "name": "+SBT Novelas"
+      },
+      {
+        "id": "PlusSbtShowDoMilhao.br",
+        "name": "+SBT Show do Milhão"
+      },
+      {
+        "id": "PlutoAnimais.br",
+        "name": "Pluto Animais"
+      },
+      {
+        "id": "PlutoAnime.br",
+        "name": "Pluto Anime"
+      },
+      {
+        "id": "PlutoCineClassicos.br",
+        "name": "Pluto Cine Classicos"
+      },
+      {
+        "id": "PlutoCineComedia.br",
+        "name": "Pluto Cine Comédia"
+      },
+      {
+        "id": "PlutoCineComediaRomantica.br",
+        "name": "Pluto Cine Comédia Romantica"
+      },
+      {
+        "id": "PlutoCineDrama.br",
+        "name": "Pluto Cine Drama"
+      },
+      {
+        "id": "PlutoCineFamilia.br",
+        "name": "Pluto Cine Família"
+      },
+      {
+        "id": "PlutoCineRomance.br",
+        "name": "Pluto Cine Romance"
+      },
+      {
+        "id": "PlutoCineSucessos.br",
+        "name": "Pluto Cine Sucessos"
+      },
+      {
+        "id": "PlutoCineTerror.br",
+        "name": "Pluto Cine Terror"
+      },
+      {
+        "id": "PlutoCozinha.br",
+        "name": "Pluto Cozinha"
+      },
+      {
+        "id": "PlutoDesenhosClassicos.br",
+        "name": "Pluto Desenhos Classicos"
+      },
+      {
+        "id": "PlutoFiccaoCientifica.br",
+        "name": "Pluto Ficção Cientifica"
+      },
+      {
+        "id": "PlutoFilmesAcao.br",
+        "name": "Pluto Filmes Ação"
+      },
+      {
+        "id": "PlutoFilmesNacionais.br",
+        "name": "Pluto Filmes Nacionais"
+      },
+      {
+        "id": "PlutoFilmesSuspense.br",
+        "name": "Pluto Filmes Suspense"
+      },
+      {
+        "id": "PlutoHistoria.br",
+        "name": "Pluto História"
+      },
+      {
+        "id": "PlutoInvestigacao.br",
+        "name": "Pluto Investigação"
+      },
+      {
+        "id": "PlutoJunior.br",
+        "name": "Pluto Junior"
+      },
+      {
+        "id": "PlutoKids.br",
+        "name": "Pluto Kids"
+      },
+      {
+        "id": "PlutoKidsClub.br",
+        "name": "Pluto Kids Club"
+      },
+      {
+        "id": "PlutoNatureza.br",
+        "name": "Pluto Natureza"
+      },
+      {
+        "id": "PlutoNovelas.br",
+        "name": "Pluto Novelas"
+      },
+      {
+        "id": "PlutoRetro.br",
+        "name": "Pluto Retro"
+      },
+      {
+        "id": "PlutoSeriesComedia.br",
+        "name": "Pluto Series Comédia"
+      },
+      {
+        "id": "PlutoTvAliens.br",
+        "name": "Pluto TV Aliens"
+      },
+      {
+        "id": "PlutoTvAnimais.br",
+        "name": "Pluto TV Animais"
+      },
+      {
+        "id": "PlutoTvAnime.br",
+        "name": "Pluto TV Anime"
+      },
+      {
+        "id": "PlutoTvAnimeAcao.br",
+        "name": "Pluto TV Anime Ação"
+      },
+      {
+        "id": "PlutoTvBangBang.br",
+        "name": "Pluto TV Bang Bang"
+      },
+      {
+        "id": "PlutoTvCanalUol.br",
+        "name": "Pluto TV Canal UOL"
+      },
+      {
+        "id": "PlutoTvCineClassicos.br",
+        "name": "Pluto TV Cine Clássicos"
+      },
+      {
+        "id": "PlutoTvCineComedia.br",
+        "name": "Pluto TV Cine Comédia"
+      },
+      {
+        "id": "PlutoTvCineComediaRomantica.br",
+        "name": "Pluto TV Cine Comédia Romântica"
+      },
+      {
+        "id": "PlutoTvCineCrime.br",
+        "name": "Pluto TV Cine Crime"
+      },
+      {
+        "id": "PlutoTvCineDrama.br",
+        "name": "Pluto TV Cine Drama"
+      },
+      {
+        "id": "PlutoTvCineFamilia.br",
+        "name": "Pluto TV Cine Família"
+      },
+      {
+        "id": "PlutoTvCineInspiracao.br",
+        "name": "Pluto TV Cine Inspiração"
+      },
+      {
+        "id": "PlutoTvCineRomance.br",
+        "name": "Pluto TV Cine Romance"
+      },
+      {
+        "id": "PlutoTvCineSucessos.br",
+        "name": "Pluto TV Cine Sucessos"
+      },
+      {
+        "id": "PlutoTvCineTerror.br",
+        "name": "Pluto TV Cine Terror"
+      },
+      {
+        "id": "PlutoTvCineTrapalhoes.br",
+        "name": "Pluto TV Cine Trapalhões"
+      },
+      {
+        "id": "PlutoTvCozinha.br",
+        "name": "Pluto TV Cozinha"
+      },
+      {
+        "id": "PlutoTvDesenhosClassicos.br",
+        "name": "Pluto TV Desenhos Clássicos"
+      },
+      {
+        "id": "PlutoTvEspiritoDeNatal.br",
+        "name": "Pluto TV Espírito de Natal"
+      },
+      {
+        "id": "PlutoTvEsportes.br",
+        "name": "Pluto TV Esportes"
+      },
+      {
+        "id": "PlutoTvFiccaoCientifica.br",
+        "name": "Pluto TV Ficção Científica"
+      },
+      {
+        "id": "PlutoTvFilmesAcao.br",
+        "name": "Pluto TV Filmes Ação"
+      },
+      {
+        "id": "PlutoTvFilmesAventura.br",
+        "name": "Pluto TV Filmes Aventura"
+      },
+      {
+        "id": "PlutoTvFilmesDeLuta.br",
+        "name": "Pluto TV Filmes de Luta"
+      },
+      {
+        "id": "PlutoTvFilmesNacionais.br",
+        "name": "Pluto TV Filmes Nacionais"
+      },
+      {
+        "id": "PlutoTvHistoria.br",
+        "name": "Pluto TV História"
+      },
+      {
+        "id": "PlutoTvInvestigacao.br",
+        "name": "Pluto TV Investigação"
+      },
+      {
+        "id": "PlutoTvJunior.br",
+        "name": "Pluto TV Junior"
+      },
+      {
+        "id": "PlutoTvKfood.br",
+        "name": "Pluto TV KFOOD"
+      },
+      {
+        "id": "PlutoTvKids.br",
+        "name": "Pluto TV Kids"
+      },
+      {
+        "id": "PlutoTvKidsClub.br",
+        "name": "Pluto TV Kids Club"
+      },
+      {
+        "id": "PlutoTvMisterios.br",
+        "name": "Pluto TV Mistérios"
+      },
+      {
+        "id": "PlutoTvNatalEmFamilia.br",
+        "name": "Pluto TV Natal em Família"
+      },
+      {
+        "id": "PlutoTvNatureza.br",
+        "name": "Pluto TV Natureza"
+      },
+      {
+        "id": "PlutoTvNegocioFechado.br",
+        "name": "Pluto TV Negócio Fechado"
+      },
+      {
+        "id": "PlutoTvNetmovies.br",
+        "name": "Pluto TV Netmovies"
+      },
+      {
+        "id": "PlutoTvNovelas.br",
+        "name": "Pluto TV Novelas"
+      },
+      {
+        "id": "PlutoTvPaisagensPorStingray.br",
+        "name": "Pluto TV Paisagens por Stingray"
+      },
+      {
+        "id": "PlutoTvPolicial.br",
+        "name": "Pluto TV Policial"
+      },
+      {
+        "id": "PlutoTvRecordNews.br",
+        "name": "Pluto TV Record News"
+      },
+      {
+        "id": "PlutoTvRetro.br",
+        "name": "Pluto TV Retrô"
+      },
+      {
+        "id": "PlutoTvRomanceDeNatal.br",
+        "name": "Pluto TV Romance de Natal"
+      },
+      {
+        "id": "PlutoTvSeriesAcao.br",
+        "name": "Pluto TV Séries Ação"
+      },
+      {
+        "id": "PlutoTvSeriesComedia.br",
+        "name": "Pluto TV Séries Comédia"
+      },
+      {
+        "id": "PlutoTvSeriesCriminais.br",
+        "name": "Pluto TV Séries Criminais"
+      },
+      {
+        "id": "PlutoTvSeriesDrama.br",
+        "name": "Pluto TV Séries Drama"
+      },
+      {
+        "id": "PlutoTvSeriesFamilia.br",
+        "name": "Pluto TV Séries Família"
+      },
+      {
+        "id": "PlutoTvSeriesNovelescas.br",
+        "name": "Pluto TV Séries Novelescas"
+      },
+      {
+        "id": "PlutoTvSeriesSciFi.br",
+        "name": "Pluto TV Séries Sci-Fi"
+      },
+      {
+        "id": "PlutoTvShowsPorStingray.br",
+        "name": "Pluto TV Shows por Stingray"
+      },
+      {
+        "id": "PlutoTvStarTrek.br",
+        "name": "Pluto TV Star Trek"
+      },
+      {
+        "id": "PlutoTvTerrorTrash.br",
+        "name": "Pluto TV Terror Trash"
+      },
+      {
+        "id": "PlutoTvTurbo.br",
+        "name": "Pluto TV Turbo"
+      },
+      {
+        "id": "PlutoTvViagens.br",
+        "name": "Pluto TV Viagens"
+      },
+      {
+        "id": "PlutoTvVidaReal.br",
+        "name": "Pluto TV Vida Real"
+      },
+      {
+        "id": "PlutoViagens.br",
+        "name": "Pluto Viagens"
+      },
+      {
+        "id": "Pokemon.br",
+        "name": "Pokémon"
+      },
+      {
+        "id": "Polishop.br",
+        "name": "Polishop"
+      },
+      {
+        "id": "Popeye.br",
+        "name": "Popeye"
+      },
+      {
+        "id": "Portatv.br",
+        "name": "PortaTV"
+      },
+      {
+        "id": "Premiere.br",
+        "name": "Premiere"
+      },
+      {
+        "id": "Premiere2.br",
+        "name": "Premiere 2"
+      },
+      {
+        "id": "Premiere3.br",
+        "name": "Premiere 3"
+      },
+      {
+        "id": "Premiere4.br",
+        "name": "Premiere 4"
+      },
+      {
+        "id": "Premiere5.br",
+        "name": "Premiere 5"
+      },
+      {
+        "id": "Premiere6.br",
+        "name": "Premiere 6"
+      },
+      {
+        "id": "Premiere7.br",
+        "name": "Premiere 7"
+      },
+      {
+        "id": "Premiere8.br",
+        "name": "Premiere 8"
+      },
+      {
+        "id": "Premiere8Mosaico.br",
+        "name": "Premiere 8 - Mosaico"
+      },
+      {
+        "id": "Premiere9.br",
+        "name": "Premiere 9"
+      },
+      {
+        "id": "PremiereClubes.br",
+        "name": "Premiere Clubes"
+      },
+      {
+        "id": "PrimeBoxBrazil.br",
+        "name": "Prime Box Brazil"
+      },
+      {
+        "id": "PrimeVideoSport.br",
+        "name": "Prime Video Sport"
+      },
+      {
+        "id": "ProntoSocorroHistoriasDeEmergencia.br",
+        "name": "Pronto-socorro: Histórias De Emergência"
+      },
+      {
+        "id": "RBATV.br",
+        "name": "RBA TV"
+      },
+      {
+        "id": "RBITV.br",
+        "name": "RBI"
+      },
+      {
+        "id": "RBSTVPelotas.br",
+        "name": "RBS TV Pelotas - TV Globo"
+      },
+      {
+        "id": "RBSTVPortoAlegre.br",
+        "name": "Globo RBS Porto Algre"
+      },
+      {
+        "id": "RBTV.br",
+        "name": "Rbtv"
+      },
+      {
+        "id": "RITTV.br",
+        "name": "RIT"
+      },
+      {
+        "id": "RPCTV.br",
+        "name": "Globo RPC"
+      },
+      {
+        "id": "RPCTVCuritiba.br",
+        "name": "RPC Curitiba"
+      },
+      {
+        "id": "RPCTVFozdoIguacu.br",
+        "name": "RPC Foz do Iguaçu - TV Globo"
+      },
+      {
+        "id": "RPCTVMaringa.br",
+        "name": "RPC Maringá"
+      },
+      {
+        "id": "RPCTVParanavai.br",
+        "name": "RPC Paranavaí"
+      },
+      {
+        "id": "RPCTVPontaGrossa.br",
+        "name": "Globo RPC TV Ponta Grossa"
+      },
+      {
+        "id": "RacerBrasil.br",
+        "name": "Trace Brasil"
+      },
+      {
+        "id": "RacerBrasilPlus.br",
+        "name": "Racer Brasil+"
+      },
+      {
+        "id": "RaiInternational.br",
+        "name": "Rai International"
+      },
+      {
+        "id": "RaiItalia.br",
+        "name": "Rai Itália"
+      },
+      {
+        "id": "RbNews.br",
+        "name": "RB News"
+      },
+      {
+        "id": "RbsTv.br",
+        "name": "RBS TV"
+      },
+      {
+        "id": "RbsTvBageGlobo.br",
+        "name": "RBS TV Bagé - Globo"
+      },
+      {
+        "id": "RbsTvErechimTvGlobo.br",
+        "name": "RBS TV Erechim- TV Globo"
+      },
+      {
+        "id": "RbsTvSantaRosaTvGlobo.br",
+        "name": "RBS TV Santa Rosa - TV Globo"
+      },
+      {
+        "id": "ReceitasFast.br",
+        "name": "Receitas Fast"
+      },
+      {
+        "id": "Record.br",
+        "name": "Record"
+      },
+      {
+        "id": "RecordBahia.br",
+        "name": "Record Bahia"
+      },
+      {
+        "id": "RecordBeloHorizonte.br",
+        "name": "Record Belo Horizonte"
+      },
+      {
+        "id": "RecordCampinas.br",
+        "name": "Record Campinas"
+      },
+      {
+        "id": "RecordGuaibaRs.br",
+        "name": "Record Guaíba RS"
+      },
+      {
+        "id": "RecordInterior.br",
+        "name": "Record Interior"
+      },
+      {
+        "id": "RecordInteriorSpRibeiraoPreto.br",
+        "name": "Record Interior SP - Ribeirao Preto"
+      },
+      {
+        "id": "RecordLitoral.br",
+        "name": "Record Litoral"
+      },
+      {
+        "id": "RecordLitoralEValeSantos.br",
+        "name": "Record Litoral e Vale - Santos"
+      },
+      {
+        "id": "RecordNatal.br",
+        "name": "Record Natal"
+      },
+      {
+        "id": "RecordNews.br",
+        "name": "Record News"
+      },
+      {
+        "id": "RecordNewsInternacional.br",
+        "name": "Record News Internacional"
+      },
+      {
+        "id": "RecordPara.br",
+        "name": "Record Pará"
+      },
+      {
+        "id": "RecordRS.br",
+        "name": "Record RS"
+      },
+      {
+        "id": "RecordRicTvOeste.br",
+        "name": "Record - RIC TV OESTE"
+      },
+      {
+        "id": "RecordTVBelem.br",
+        "name": "Record Belém"
+      },
+      {
+        "id": "RecordTVBrasilia.br",
+        "name": "Record Brasília"
+      },
+      {
+        "id": "RecordTVGoias.br",
+        "name": "Record GO"
+      },
+      {
+        "id": "RecordTVManaus.br",
+        "name": "Record Manaus"
+      },
+      {
+        "id": "RecordTVMinas.br",
+        "name": "RecordTV Minas"
+      },
+      {
+        "id": "RecordTVPaulista.br",
+        "name": "Record Paulista"
+      },
+      {
+        "id": "RecordTVRio.br",
+        "name": "RecordTV Rio"
+      },
+      {
+        "id": "RecordTVRioPreto.br",
+        "name": "Record TV Rio Preto"
+      },
+      {
+        "id": "RecordtvVilaReal.br",
+        "name": "RecordTV Vila Real"
+      },
+      {
+        "id": "RedBullTv.br",
+        "name": "Red Bull TV"
+      },
+      {
+        "id": "Rede21.br",
+        "name": "Rede 21"
+      },
+      {
+        "id": "RedeAmazonica.br",
+        "name": "Rede Amazônica"
+      },
+      {
+        "id": "RedeAmazonicaBoaVista.br",
+        "name": "Rede Amazônica Boa Vista"
+      },
+      {
+        "id": "RedeAmazonicaManaus.br",
+        "name": "Rede Amazônica Manaus"
+      },
+      {
+        "id": "RedeAmazonicaPortoVelho.br",
+        "name": "Rede Amazônica Porto Velho"
+      },
+      {
+        "id": "RedeAmazonicaRioBranco.br",
+        "name": "Rede Amazônica Rio Branco"
+      },
+      {
+        "id": "RedeBrasil.br",
+        "name": "Rede Brasil"
+      },
+      {
+        "id": "RedeFamilia.br",
+        "name": "Rede Família"
+      },
+      {
+        "id": "RedeGlobo.br",
+        "name": "Globo"
+      },
+      {
+        "id": "RedeGospel.br",
+        "name": "TV Rede Gospel"
+      },
+      {
+        "id": "RedeMais.br",
+        "name": "Rede Mais"
+      },
+      {
+        "id": "RedeMassa.br",
+        "name": "Rede Massa"
+      },
+      {
+        "id": "RedeMassaSbt.br",
+        "name": "Rede Massa - SBT"
+      },
+      {
+        "id": "RedeMetropole.br",
+        "name": "Metrópoles"
+      },
+      {
+        "id": "RedeMinas.br",
+        "name": "Rede Minas"
+      },
+      {
+        "id": "RedeSeculo21.br",
+        "name": "Rede Século 21"
+      },
+      {
+        "id": "RedeSim.br",
+        "name": "Rede Sim"
+      },
+      {
+        "id": "RedeSuper.br",
+        "name": "Rede Super"
+      },
+      {
+        "id": "RedeSuperPlus.br",
+        "name": "Rede Super +"
+      },
+      {
+        "id": "RedeTV.br",
+        "name": "RedeTV!"
+      },
+      {
+        "id": "RedeTVES.br",
+        "name": "Rede TV! ES"
+      },
+      {
+        "id": "RedeVida.br",
+        "name": "Rede Vida"
+      },
+      {
+        "id": "Rftv.br",
+        "name": "Rftv"
+      },
+      {
+        "id": "RicRecordOeste.br",
+        "name": "RIC Record Oeste"
+      },
+      {
+        "id": "RicTv.br",
+        "name": "RIC TV"
+      },
+      {
+        "id": "RicTvMaringa.br",
+        "name": "RIC TV Maringá"
+      },
+      {
+        "id": "RictvCuritiba.br",
+        "name": "RicTV Curitiba"
+      },
+      {
+        "id": "RomanceChannel.br",
+        "name": "Romance Channel"
+      },
+      {
+        "id": "RookieBlue.br",
+        "name": "Rookie Blue"
+      },
+      {
+        "id": "RpcCascavel.br",
+        "name": "RPC Cascavel"
+      },
+      {
+        "id": "RpcLondrina.br",
+        "name": "RPC Londrina"
+      },
+      {
+        "id": "Runtime.br",
+        "name": "Runtime"
+      },
+      {
+        "id": "RuntimeAcao.br",
+        "name": "Runtime Ação"
+      },
+      {
+        "id": "RuntimeCinespanto.br",
+        "name": "Runtime Cinespanto"
+      },
+      {
+        "id": "RuntimeComedia.br",
+        "name": "Runtime Comédia"
+      },
+      {
+        "id": "RuntimeCrime.br",
+        "name": "Runtime Crime"
+      },
+      {
+        "id": "RuntimeFamilia.br",
+        "name": "Runtime Família"
+      },
+      {
+        "id": "RuntimeRomance.br",
+        "name": "Runtime Romance"
+      },
+      {
+        "id": "SBTCuiaba.br",
+        "name": "SBT Cuiabá"
+      },
+      {
+        "id": "SBTInterior.br",
+        "name": "SBT Interior"
+      },
+      {
+        "id": "SBTKids.br",
+        "name": "SBT Kids"
+      },
+      {
+        "id": "SBTNacional.br",
+        "name": "SBT"
+      },
+      {
+        "id": "SBTNews.br",
+        "name": "SBT News"
+      },
+      {
+        "id": "SBTRio.br",
+        "name": "SBT Rio"
+      },
+      {
+        "id": "SBTSinop.br",
+        "name": "TV Cidade"
+      },
+      {
+        "id": "SESCTV.br",
+        "name": "SescTV"
+      },
+      {
+        "id": "SICTV.br",
+        "name": "SIC TV °"
+      },
+      {
+        "id": "SaborArte.br",
+        "name": "Sabor & Arte"
+      },
+      {
+        "id": "SaborArte2.br",
+        "name": "SaborArte2.br"
+      },
+      {
+        "id": "SalonLine.br",
+        "name": "Salon Line"
+      },
+      {
+        "id": "SatoPlus.br",
+        "name": "Sato+"
+      },
+      {
+        "id": "SbtAmazonas.br",
+        "name": "SBT Amazonas"
+      },
+      {
+        "id": "SbtCentral.br",
+        "name": "SBT Central"
+      },
+      {
+        "id": "SbtInternacional.br",
+        "name": "SBT Internacional (NA)"
+      },
+      {
+        "id": "SbtNordeste.br",
+        "name": "SBT Nordeste"
+      },
+      {
+        "id": "SbtNovaFriburgo.br",
+        "name": "SBT Nova Friburgo"
+      },
+      {
+        "id": "SbtPi.br",
+        "name": "SBT PI"
+      },
+      {
+        "id": "SbtPr.br",
+        "name": "SBT PR"
+      },
+      {
+        "id": "SbtRedeMassaTvNaipi.br",
+        "name": "SBT - Rede Massa TV Naipi"
+      },
+      {
+        "id": "SbtRibeirao.br",
+        "name": "SBT Ribeirão"
+      },
+      {
+        "id": "SbtRj.br",
+        "name": "SBT RJ"
+      },
+      {
+        "id": "SbtRp.br",
+        "name": "SBT RP"
+      },
+      {
+        "id": "SbtRs.br",
+        "name": "SBT RS"
+      },
+      {
+        "id": "SbtTvDifusora.br",
+        "name": "SBT TV Difusora(Ma)"
+      },
+      {
+        "id": "SccSbt.br",
+        "name": "SCC SBT"
+      },
+      {
+        "id": "SessaoTrash.br",
+        "name": "Sessão Trash"
+      },
+      {
+        "id": "Sexprive.br",
+        "name": "(+18) Sexprivé"
+      },
+      {
+        "id": "Sextreme.br",
+        "name": "Sextreme"
+      },
+      {
+        "id": "SexyHot.br",
+        "name": "Sexy Hot"
+      },
+      {
+        "id": "SftCombat.br",
+        "name": "SFT Combat"
+      },
+      {
+        "id": "Shoptime.br",
+        "name": "Shoptime"
+      },
+      {
+        "id": "SicInternacional.br",
+        "name": "SIC Internacional"
+      },
+      {
+        "id": "SmithsonianChannelPlutoTv.br",
+        "name": "Smithsonian Channel Pluto TV"
+      },
+      {
+        "id": "Sobrevivi.br",
+        "name": "Sobrevivi"
+      },
+      {
+        "id": "SonyChannel.br",
+        "name": "Sony Channel"
+      },
+      {
+        "id": "SonyMovies.br",
+        "name": "Sony Movies"
+      },
+      {
+        "id": "SonyOneSharkTankBrasil.br",
+        "name": "Sony One Shark Tank Brasil"
+      },
+      {
+        "id": "SouthParkColecaoCartman.br",
+        "name": "South Park: Coleção Cartman"
+      },
+      {
+        "id": "SouthParkColecaoKenny.br",
+        "name": "South Park: Coleção Kenny"
+      },
+      {
+        "id": "SouthParkColecaoKyle.br",
+        "name": "South Park: Coleção Kyle"
+      },
+      {
+        "id": "SouthParkColecaoStan.br",
+        "name": "South Park: Coleção Stan"
+      },
+      {
+        "id": "Space.br",
+        "name": "Space"
+      },
+      {
+        "id": "SparktvPlus.br",
+        "name": "SparkTV+"
+      },
+      {
+        "id": "SporTV.br",
+        "name": "sportv"
+      },
+      {
+        "id": "SporTV2.br",
+        "name": "sportv 2"
+      },
+      {
+        "id": "SporTV3.br",
+        "name": "sportv 3"
+      },
+      {
+        "id": "Sportv4.br",
+        "name": "SporTV 4"
+      },
+      {
+        "id": "Sportynet.br",
+        "name": "SportyNet"
+      },
+      {
+        "id": "SportynetPlus.br",
+        "name": "SportyNet +"
+      },
+      {
+        "id": "SportynetPlus1.br",
+        "name": "SportyNet + 1"
+      },
+      {
+        "id": "SportynetPlus2.br",
+        "name": "SportyNet + 2"
+      },
+      {
+        "id": "SportynetPlus3.br",
+        "name": "SportyNet + 3"
+      },
+      {
+        "id": "StarChannel.br",
+        "name": "Star Channel"
+      },
+      {
+        "id": "StingrayCityscapes.br",
+        "name": "Stingray Cityscapes"
+      },
+      {
+        "id": "StingrayHitsBrasileiros.br",
+        "name": "Stingray Hits Brasileiros"
+      },
+      {
+        "id": "StudioUniversal.br",
+        "name": "Studio Universal"
+      },
+      {
+        "id": "SuperMix.br",
+        "name": "Mega TV"
+      },
+      {
+        "id": "SuperOnze.br",
+        "name": "Super Onze"
+      },
+      {
+        "id": "Syfy.br",
+        "name": "Syfy"
+      },
+      {
+        "id": "TLC.br",
+        "name": "TLC"
+      },
+      {
+        "id": "TVACritica.br",
+        "name": "TV A Crítica"
+      },
+      {
+        "id": "TVAlterosaLeste.br",
+        "name": "TV Alterosa Leste"
+      },
+      {
+        "id": "TVAnhangueraGoiania.br",
+        "name": "TV Anhanguera Goiânia"
+      },
+      {
+        "id": "TVAntena10.br",
+        "name": "TV Antena 10"
+      },
+      {
+        "id": "TVAparecida.br",
+        "name": "TV Aparecida"
+      },
+      {
+        "id": "TVArapuan.br",
+        "name": "TV Arapuan"
+      },
+      {
+        "id": "TVAratu.br",
+        "name": "TV Aratu"
+      },
+      {
+        "id": "TVAsaBranca.br",
+        "name": "TV Asa Branca"
+      },
+      {
+        "id": "TVAtalaia.br",
+        "name": "TV Atalaia"
+      },
+      {
+        "id": "TVBahia.br",
+        "name": "TV Bahia"
+      },
+      {
+        "id": "TVBarrigaVerde.br",
+        "name": "TV Barriga Verde"
+      },
+      {
+        "id": "TVBrasil.br",
+        "name": "TV Brasil"
+      },
+      {
+        "id": "TVBrasil2.br",
+        "name": "TV Brasil 2"
+      },
+      {
+        "id": "TVBrasilInternacional.br",
+        "name": "TV Brasil Internacional"
+      },
+      {
+        "id": "TVCaboBranco.br",
+        "name": "TV Cabo Branco"
+      },
+      {
+        "id": "TVCamara.br",
+        "name": "TV Camara"
+      },
+      {
+        "id": "TVCancaoNova.br",
+        "name": "Canção Nova"
+      },
+      {
+        "id": "TVCancaoNovaInternacional.br",
+        "name": "Canção Nova Internacional"
+      },
+      {
+        "id": "TVCentroAmerica.br",
+        "name": "TV Centro América"
+      },
+      {
+        "id": "TVCidadeFortaleza.br",
+        "name": "TV Cidade Fortaleza"
+      },
+      {
+        "id": "TVCidadeVerde.br",
+        "name": "TV Cidade Verde"
+      },
+      {
+        "id": "TVClube.br",
+        "name": "TV Clube"
+      },
+      {
+        "id": "TVComunitaria.br",
+        "name": "Canal Comunitário"
+      },
+      {
+        "id": "TVCorreio.br",
+        "name": "TV Correio"
+      },
+      {
+        "id": "TVCultura.br",
+        "name": "Cultura"
+      },
+      {
+        "id": "TVCulturaPaulista.br",
+        "name": "TV Cultura Paulista"
+      },
+      {
+        "id": "TVDiario.br",
+        "name": "TV Diário"
+      },
+      {
+        "id": "TVDiarioMogidasCruzes.br",
+        "name": "TV Diário Mogi das Cruzes"
+      },
+      {
+        "id": "TVEBahia.br",
+        "name": "TVE Bahia"
+      },
+      {
+        "id": "TVERS.br",
+        "name": "TVE RS"
+      },
+      {
+        "id": "TVEscola.br",
+        "name": "TV Escola"
+      },
+      {
+        "id": "TVEvangelizar.br",
+        "name": "TV Evangelizar"
+      },
+      {
+        "id": "TVFronteira.br",
+        "name": "TV Fronteira"
+      },
+      {
+        "id": "TVGazeta.br",
+        "name": "TV Gazeta"
+      },
+      {
+        "id": "TVGloboBrasilia.br",
+        "name": "Globo Brasília"
+      },
+      {
+        "id": "TVGloboMinas.br",
+        "name": "Globo MG"
+      },
+      {
+        "id": "TVGloboNordeste.br",
+        "name": "Globo Nordeste"
+      },
+      {
+        "id": "TVGloboRiodeJaneiro.br",
+        "name": "Globo RJ"
+      },
+      {
+        "id": "TVGloboSaoPaulo.br",
+        "name": "Globo SP"
+      },
+      {
+        "id": "TVGrandeRio.br",
+        "name": "TV Grande Rio"
+      },
+      {
+        "id": "TVIntegracao.br",
+        "name": "TV Integração"
+      },
+      {
+        "id": "TVIntegracaoAraxa.br",
+        "name": "TV Integração Araxá"
+      },
+      {
+        "id": "TVIntegracaoItuiutaba.br",
+        "name": "TV Integração Ituiutaba"
+      },
+      {
+        "id": "TVJangadeiro.br",
+        "name": "TV Jangadeiro"
+      },
+      {
+        "id": "TVJustica.br",
+        "name": "TV Justiça"
+      },
+      {
+        "id": "TVLeste.br",
+        "name": "TV Leste"
+      },
+      {
+        "id": "TVMaisFamilia.br",
+        "name": "Rede Mais Família"
+      },
+      {
+        "id": "TVMirante.br",
+        "name": "TV Mirante - TV Globo"
+      },
+      {
+        "id": "TVMorenaPontaPora.br",
+        "name": "TV Morena Ponta Porã"
+      },
+      {
+        "id": "TVPaiEterno.br",
+        "name": "TV Pai Eterno"
+      },
+      {
+        "id": "TVPajucara.br",
+        "name": "TV Pajuçara"
+      },
+      {
+        "id": "TVPampa.br",
+        "name": "TV Pampa"
+      },
+      {
+        "id": "TVParanaTurismo.br",
+        "name": "TV Paraná Turismo"
+      },
+      {
+        "id": "TVParanaiba.br",
+        "name": "TV Paranaíba"
+      },
+      {
+        "id": "TVPontaNegra.br",
+        "name": "TV Ponta Negra"
+      },
+      {
+        "id": "TVRaTimBum.br",
+        "name": "TV RÁ Tim Bum"
+      },
+      {
+        "id": "TVRioSul.br",
+        "name": "TV Rio Sul"
+      },
+      {
+        "id": "TVSenado.br",
+        "name": "TV Senado"
+      },
+      {
+        "id": "TVSergipe.br",
+        "name": "TV Sergipe"
+      },
+      {
+        "id": "TVSerraDourada.br",
+        "name": "TV Serra Dourada"
+      },
+      {
+        "id": "TVSucesso.br",
+        "name": "TV Sucesso"
+      },
+      {
+        "id": "TVTEMBauru.br",
+        "name": "TV TEM Bauru"
+      },
+      {
+        "id": "TVTEMItapetininga.br",
+        "name": "TV TEM Itapetininga"
+      },
+      {
+        "id": "TVTEMSaoJosedoRioPreto.br",
+        "name": "TV TEM S?o Jos? do Rio Preto"
+      },
+      {
+        "id": "TVTEMSorocaba.br",
+        "name": "TV TEM Sorocaba"
+      },
+      {
+        "id": "TVTapajos.br",
+        "name": "TV Tapajós"
+      },
+      {
+        "id": "TVTarobaCascavel.br",
+        "name": "TV Tarobá Cascavel"
+      },
+      {
+        "id": "TVTerceiroAnjo.br",
+        "name": "TV Terceiro Anjo"
+      },
+      {
+        "id": "TVThathi.br",
+        "name": "TV Thathi"
+      },
+      {
+        "id": "TVTibagi.br",
+        "name": "TV Tibagi"
+      },
+      {
+        "id": "TVTribuna.br",
+        "name": "TV Tribuna"
+      },
+      {
+        "id": "TVTropical.br",
+        "name": "TV Tropical"
+      },
+      {
+        "id": "TVUniversal.br",
+        "name": "Universal TV"
+      },
+      {
+        "id": "TVUniversitaria.br",
+        "name": "Canal Universitário"
+      },
+      {
+        "id": "TVVanguardaTaubate.br",
+        "name": "TV Vanguarda Taubaté"
+      },
+      {
+        "id": "TVVerdesMares.br",
+        "name": "TV Verdes Mares"
+      },
+      {
+        "id": "TVVitoria.br",
+        "name": "TV Vitória"
+      },
+      {
+        "id": "TastemadeCasa.br",
+        "name": "Tastemade Casa"
+      },
+      {
+        "id": "TastemadeFood.br",
+        "name": "Tastemade Food"
+      },
+      {
+        "id": "TastemadeViagem.br",
+        "name": "Tastemade Viagem"
+      },
+      {
+        "id": "Tbc.br",
+        "name": "TBC"
+      },
+      {
+        "id": "Tbs.br",
+        "name": "TBS"
+      },
+      {
+        "id": "Tcm.br",
+        "name": "TCM"
+      },
+      {
+        "id": "TelecineAction.br",
+        "name": "Telecine Action"
+      },
+      {
+        "id": "TelecineCult.br",
+        "name": "Telecine Cult"
+      },
+      {
+        "id": "TelecineFun.br",
+        "name": "Telecine Fun"
+      },
+      {
+        "id": "TelecinePipoca.br",
+        "name": "Telecine Pipoca"
+      },
+      {
+        "id": "TelecinePremium.br",
+        "name": "Telecine Premium"
+      },
+      {
+        "id": "TelecineTouch.br",
+        "name": "Telecine Touch"
+      },
+      {
+        "id": "TemperoDeFimDeAno.br",
+        "name": "Tempero de Fim de Ano"
+      },
+      {
+        "id": "TerraViva.br",
+        "name": "Terra Viva"
+      },
+      {
+        "id": "TestesDeAppsMediaroom.br",
+        "name": "Testes de apps Mediaroom"
+      },
+      {
+        "id": "ThPlusBandLitoral.br",
+        "name": "TH+ Band Litoral"
+      },
+      {
+        "id": "ThPlusRecordCampinas.br",
+        "name": "TH+ Record Campinas"
+      },
+      {
+        "id": "ThPlusSbtInterior.br",
+        "name": "TH+ SBT Interior"
+      },
+      {
+        "id": "TheNanny.br",
+        "name": "The Nanny"
+      },
+      {
+        "id": "ThePetCollective.br",
+        "name": "The Pet Collective"
+      },
+      {
+        "id": "TheWalkingDeadByAmc.br",
+        "name": "The Walking Dead by AMC"
+      },
+      {
+        "id": "TikTokRadioBrasil.br",
+        "name": "TikTok Radio Brasil"
+      },
+      {
+        "id": "TimesBrasil.br",
+        "name": "Times Brasil"
+      },
+      {
+        "id": "TimesExclusivoCnbc.br",
+        "name": "Times Exclusivo CNBC"
+      },
+      {
+        "id": "Tnt.br",
+        "name": "TNT"
+      },
+      {
+        "id": "TntNovelas.br",
+        "name": "TNT Novelas"
+      },
+      {
+        "id": "TntSeries.br",
+        "name": "TNT Séries"
+      },
+      {
+        "id": "ToTvAnhangueraPalmas.br",
+        "name": "TO TV Anhanguera Palmas"
+      },
+      {
+        "id": "TodoMundoOdeiaOChris.br",
+        "name": "Todo Mundo Odeia o Chris"
+      },
+      {
+        "id": "Tokusato.br",
+        "name": "Tokusato"
+      },
+      {
+        "id": "Tooncast.br",
+        "name": "Tooncast"
+      },
+      {
+        "id": "TopaOuNaoTopaEua.br",
+        "name": "Topa ou Não Topa EUA"
+      },
+      {
+        "id": "TravelBoxBrazil.br",
+        "name": "Travel Box Brazil"
+      },
+      {
+        "id": "TravelFood.br",
+        "name": "Travel & Food"
+      },
+      {
+        "id": "Travelxp.br",
+        "name": "Travelxp"
+      },
+      {
+        "id": "TripBrasilChannel.br",
+        "name": "Trip Brasil Channel"
+      },
+      {
+        "id": "TurmaDaMonica.br",
+        "name": "Turma da Mônica"
+      },
+      {
+        "id": "Tv5MondeAmeriqueLatine.br",
+        "name": "TV5 Monde Amerique Latine"
+      },
+      {
+        "id": "Tv5monde.br",
+        "name": "TV5Monde"
+      },
+      {
+        "id": "TvAlterosa.br",
+        "name": "TV Alterosa"
+      },
+      {
+        "id": "TvAlterosaSbt.br",
+        "name": "TV Alterosa - SBT"
+      },
+      {
+        "id": "TvAsaBrancaAl.br",
+        "name": "TV Asa Branca AL"
+      },
+      {
+        "id": "TvBandVale.br",
+        "name": "TV Band Vale"
+      },
+      {
+        "id": "TvCatarina.br",
+        "name": "TV Catarina"
+      },
+      {
+        "id": "TvCidadeSaoLuis.br",
+        "name": "TV Cidade São Luís"
+      },
+      {
+        "id": "TvConquista.br",
+        "name": "TvConquista.br"
+      },
+      {
+        "id": "TvDiarioCe.br",
+        "name": "TV Diário CE"
+      },
+      {
+        "id": "TvEspanha.br",
+        "name": "TV Espanha"
+      },
+      {
+        "id": "TvGazetaNoroeste.br",
+        "name": "TV Gazeta Noroeste"
+      },
+      {
+        "id": "TvGazetaNorte.br",
+        "name": "TV Gazeta Norte"
+      },
+      {
+        "id": "TvGazetaSul.br",
+        "name": "TV Gazeta Sul"
+      },
+      {
+        "id": "TvGloboRpcCascavel.br",
+        "name": "TV Globo - RPC Cascavel"
+      },
+      {
+        "id": "TvGuararapes.br",
+        "name": "TV Guararapes"
+      },
+      {
+        "id": "TvIntegracaoJuizDeFora.br",
+        "name": "TV Integração Juiz de Fora"
+      },
+      {
+        "id": "TvIntegracaoUberaba.br",
+        "name": "TV Integração Uberaba"
+      },
+      {
+        "id": "TvIntegracaoUberlandia.br",
+        "name": "TV Integração Uberlândia"
+      },
+      {
+        "id": "TvJornal.br",
+        "name": "TV Jornal"
+      },
+      {
+        "id": "TvKorea.br",
+        "name": "TV Korea"
+      },
+      {
+        "id": "TvMaringa.br",
+        "name": "TV Maringá"
+      },
+      {
+        "id": "TvMiranteSaoLuis.br",
+        "name": "TV Mirante São Luís"
+      },
+      {
+        "id": "TvMorena.br",
+        "name": "TV Morena"
+      },
+      {
+        "id": "TvMorenaCorumba.br",
+        "name": "TV Morena Corumbá"
+      },
+      {
+        "id": "TvNovaNordeste.br",
+        "name": "TV Nova Nordeste"
+      },
+      {
+        "id": "TvOeste.br",
+        "name": "TV Oeste"
+      },
+      {
+        "id": "TvPampaSulRedeTv.br",
+        "name": "TV Pampa Sul - Rede TV"
+      },
+      {
+        "id": "TvParanaibaRecordTv.br",
+        "name": "TV Paranaíba - Record TV"
+      },
+      {
+        "id": "TvPontaVerde.br",
+        "name": "TV Ponta Verde"
+      },
+      {
+        "id": "TvRedeMaisVarginha.br",
+        "name": "TV Rede Mais Varginha"
+      },
+      {
+        "id": "TvSim.br",
+        "name": "TV Sim"
+      },
+      {
+        "id": "TvSorocaba.br",
+        "name": "TV Sorocaba"
+      },
+      {
+        "id": "TvTambau.br",
+        "name": "TV Tambau"
+      },
+      {
+        "id": "TvTaroba.br",
+        "name": "TV Tarobá"
+      },
+      {
+        "id": "TvTemSjrp.br",
+        "name": "TV TEM SJRP"
+      },
+      {
+        "id": "TvTribunaPe.br",
+        "name": "TV Tribuna PE"
+      },
+      {
+        "id": "TvTribunaSantos.br",
+        "name": "TV Tribuna Santos"
+      },
+      {
+        "id": "TvVanguarda.br",
+        "name": "TV Vanguarda"
+      },
+      {
+        "id": "TvVitoriosa.br",
+        "name": "TV Vitoriosa"
+      },
+      {
+        "id": "TvVitoriosaSbt.br",
+        "name": "TV Vitoriosa - SBT"
+      },
+      {
+        "id": "TvbBand.br",
+        "name": "TVB Band"
+      },
+      {
+        "id": "TvbCampinas.br",
+        "name": "TVB Campinas"
+      },
+      {
+        "id": "Tve.br",
+        "name": "TVE"
+      },
+      {
+        "id": "TveInternacional.br",
+        "name": "TVE Internacional"
+      },
+      {
+        "id": "UbisoftTv.br",
+        "name": "Ubisoft TV"
+      },
+      {
+        "id": "Ufc.br",
+        "name": "UFC"
+      },
+      {
+        "id": "UlbraTv.br",
+        "name": "Ulbra TV"
+      },
+      {
+        "id": "UniversalPremiere.br",
+        "name": "Universal Premiere"
+      },
+      {
+        "id": "UniversalReality.br",
+        "name": "Universal Reality"
+      },
+      {
+        "id": "UrbanDocs.br",
+        "name": "Urban Docs"
+      },
+      {
+        "id": "UrbanDrive.br",
+        "name": "Urban Drive"
+      },
+      {
+        "id": "UrbanKids.br",
+        "name": "Urban Kids"
+      },
+      {
+        "id": "UrbanMoviesPlus.br",
+        "name": "Urban Movies +"
+      },
+      {
+        "id": "UrbanRetroPlus.br",
+        "name": "Urban Retro +"
+      },
+      {
+        "id": "UrbanSeriesPlus.br",
+        "name": "Urban Series +"
+      },
+      {
+        "id": "UrbanTravel.br",
+        "name": "Urban Travel"
+      },
+      {
+        "id": "UsaNetwork.br",
+        "name": "USA Network"
+      },
+      {
+        "id": "VEJAPlusTV.br",
+        "name": "Veja+"
+      },
+      {
+        "id": "Vh1MegaHits.br",
+        "name": "VH1 Mega Hits"
+      },
+      {
+        "id": "VtvSantos.br",
+        "name": "VTV Santos"
+      },
+      {
+        "id": "VtvSbt.br",
+        "name": "VTV SBT"
+      },
+      {
+        "id": "WarnerChannel.br",
+        "name": "Warner Channel"
+      },
+      {
+        "id": "WesternBound.br",
+        "name": "Western Bound"
+      },
+      {
+        "id": "WhePlayPlus.br",
+        "name": "WHE Play+"
+      },
+      {
+        "id": "WooHoo.br",
+        "name": "Woohoo"
+      },
+      {
+        "id": "WoohooSurf.br",
+        "name": "Woohoo Surf"
+      },
+      {
+        "id": "WorldPokerTour.br",
+        "name": "World Poker Tour"
+      },
+      {
+        "id": "Xsports.br",
+        "name": "Xsports"
+      },
+      {
+        "id": "Yeeaah.br",
+        "name": "Yeeaah"
+      },
+      {
+        "id": "YuGiOh.br",
+        "name": "Yu-Gi-Oh"
+      },
+      {
+        "id": "Yupi.br",
+        "name": "Yupi"
+      },
+      {
+        "id": "ZNation.br",
+        "name": "Z Nation"
+      },
+      {
+        "id": "Zoomoo.br",
+        "name": "ZooMoo"
+      },
+      {
+        "id": "geTV.br",
+        "name": "ge TV"
+      },
+      {
+        "id": "truTV.br",
+        "name": "TRU TV"
+      }
+    ],
+    "removed": [],
+    "partial": true,
+    "notes": []
+  }
+]
